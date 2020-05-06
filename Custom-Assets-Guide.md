@@ -35,10 +35,14 @@ Materials are seamless PNG files. They require an additional border PNG, which i
 
 
 ## 3. Packaging the pack
-Text
+To bundle your custom assets, go to the dropdown menu inside Dungeondraft and select Package Custom Assets. It will pop open a new window (which may have led you to this guide). Click Browser for the Base Folder path and navigate to your pack folder. You will want to highlight the folder from the outside of the folder rather than inside, then click Select Folder.
+
+Fill in the appropriate fields like the Name, Author, and Version. These fields are displayed to future users. Click Package to create the .dungeondraft_pack file. If you have already set a custom assets directory, it will place the pack there. Otherwise, it will default to the current user's My Documents folder.
 
 ## 4. Testing your assets
-Text
+Once you created your pack, you can immediately test it by creating a new map and clicking on 💎Edit Asset Pack Selection. Your new pack should appear in the list. Check the checkbox for your pack, hit Accept, and create the new map. Now you can test your pack, and modify any issues.
+
+In order to modify a pack, you will need to quit Dungeondraft and delete the .dungeondraft_pack file. Dungeondraft reads any packs into the memory, so you won't be able to modify existing packs without closing it first.
 
 ## 5. Distributing the pack
 Text
