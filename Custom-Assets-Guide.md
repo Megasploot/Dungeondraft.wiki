@@ -5,7 +5,7 @@ Inside the folder are files and sub-folders that Dungeondraft needs to determine
 
 You can skip to [Packaging the pack](#packaging-thepack) to test the example as is. Otherwise, proceed to add a few test assets yourself for the pack.
 
-## Authoring custom assets
+## 2. Authoring custom assets
 There are two primary types of files to author. The PNG are your raw art files that will be used to display drawings inside /textures folder. The rest are JSON text files located inside the /data folder. The purpose of each JSON text file is desginated by their file extension (e.g. dungeondraft_wall informs Dungeondraft where the wall file and the default color are).
 
 It is important to keep the PNG files in their respective folders, as Dungeondraft depends on these folders to determine what they will be used for. Subfolders inside these folders are okay, but really only necessary for the /objects folder to help organize a large library of objects.
@@ -19,14 +19,14 @@ It is important to keep the PNG files in their respective folders, as Dungeondra
 ### Portals
 ### Lights
 
-## Packaging the pack
+## 3. Packaging the pack
 Text
 
-## Testing your assets
+## 4. Testing your assets
 Text
 
-## Distributing the pack
+## 5. Distributing the pack
 Text
 
-## Updating the pack
+## Addendum: Updating the pack
 Text
