@@ -10,6 +10,8 @@ There are two primary types of files to author. The PNG are your raw art files t
 
 It is important to keep the PNG files in their respective folders, as Dungeondraft depends on these folders to determine what they will be used for. Subfolders inside these folders are okay, but really only necessary for the /objects folder to help organize a large library of objects.
 
+The PNGs are authored at 256 ppi resolution natively. That means that Dungeondraft treats 256 pixels you draw as one grid unit across.
+
 ### Objects
 Objects are just PNG files. Once placed into /textures/objects/ or its subfolders, they will start showing up in Dungeondraft's library at the end of the list.
 
@@ -19,9 +21,7 @@ To help organize it, you can add Tags and Tagsets. Open
 To make, custom colorable objects, draw the colorable area in generally reddish tone. Then inside the tags file, add the reference to the object under "Colorable" tag.
 
 ### Terrain
-Terrain are seamless PNG files. Ideally they are 2048x2048 in size, but the most important feature is that they tile seamlessly. The terrain system has a hidden mechanic that reads the alpha channel of the PNG as a way to blend together different terrain based on depth. If you simply want normal blending, leave the alpha channel alone. Otherwise, read the next section.
-
-Place them in /textures/terrain/
+Terrain are seamless PNG files. Ideally they are 2048x2048 in size, but the most important feature is that they tile seamlessly. The terrain system has a hidden mechanic that reads the alpha channel of the PNG as a way to blend together different terrain based on depth. If you simply want normal blending, leave the alpha channel alone. Otherwise, read the next section. Place them in /textures/terrain/
 
 Terrain blend with each other based on the depth described in the alpha channel. The brighter the alpha, the taller in elevation that section of the terrain. In real-world analogy, if you draw snow on top of cracked earth, it should fill in the cracks first, because cracks are lower. Likewise, the cracked earth terrain in Dungeondraft has darker alpha for the cracks than the rest of the image. Therefore, when a user draws another terrain over the cracked earth texture, it will fill the cracks before filling the rest of the terrain.
 
@@ -29,20 +29,50 @@ Terrain blend with each other based on the depth described in the alpha channel.
 Materials are seamless PNG files. They require an additional border PNG, which is used to encircle each material. You should name the material and its borders *materialname*_tile.png and *materialname*_border.png respectively. Place them in /textures/materials/. Ideally, the border textures have at least a 1 pixel transparent gap at the top and bottom of the texture. The top of the border is the outer edge, while the bottom of the border will overlap the material.
 
 ### Tilesets
+A Tileset is a black-and-white PNG texture that contains square tiles that can be placed as floor shapes. They come in 3 flavors:
+* Simple
+* Smart
+* Smart Double
+The location of the texture file determines what type of Tileset it is.
+
+#### Simple
+Simple tilesets randomly picks tiles. These are 1024 x 1024 textures that contain 4 x 4 tiles (16 total). They are randomly placed on the grid.
+
+#### Smart
+Smart tilesets pick random tiles unless the user creates a corridor. These are 1024 x 2048 textures that contain 4 x 8 tiles (32 total). The top half functions identically to the simple tileset. The bottom half of the texture are single-wide corridors that are used when a user draws narrow corridors. These must be laid out in the exact same pattern as the example. Dungeondraft will properly place t-junctions, deadends, and corners based on the layout.
+
+### Smart Double
+Smart double tilesets are exactly the same as the Smart tileset except that the texture size is 2048 x 2048 containing 8 x 8 tiles (64 total). It's a smart tile where the author can provide more variety if they desire.
+
+Tilesets can be custom colored. In that case, the artist would create a colored PNG instead of black-and-white. The reddish colors are what Dungeondraft uses as the cue to replace.
+
+To complete a tileset, you need to add the meta file for the tileset. These are located in the /data/tilesets/ folder with the extension .dungeondraft_tileset. There are 3 examples corresponding to each of the 3 flavors of tilesets for you to copy. Follow the same format, but replace the fields with your own.
+
+Path is the location of the tileset image file.
+
+Name is the displayed name.
+
+Type is either 'normal' or 'custom_color' based on the image type.
+
+Color is the default color for the tileset.
+
 ### Walls
-/data/walls
+Walls are black-and-white long textures that tile seamelessly left-to-right. They can be placed with the Wall tool but also can automatically wrap any Floor Shapes. Line-of-sight blockers will be automatically generated in the middle of your texture when a user creates a wall, so it is important to align where the wall should cut off lighting.
+
+Every wall needs an accompanying meta file inside the /data/walls/ folder. Copy the sample_wall.dungeondraft_wall file and change *sample_wall* to the name of your wall. Then edit with a text editor, the path and color to correspond to your texture file and default color respectively.
+
 ### Paths
-Paths are long PNGs. Make sure the image loops/tiles left to right. It is ideal to have at least a 1 pixel transparent gap at the top and bottom of the image to prevent float-point artifacts.
-Place them in /textures/paths/.
+Paths are long PNGs. Make sure the image loops/tiles left to right. It is ideal to have at least a 1 pixel transparent gap at the top and bottom of the image to prevent float-point artifacts. Place them in /textures/paths/.
 
 ### Portals
 Portals are doors, windows, or anything else that can be connect two areas together. They must be exactly 256 pixels wide PNGs. Center the portal image. You do not need additional data for portals to work. Place them in /textures/portals/.
 
 ### Lights
-Lights are grayscale PNG textures of square size. Dungeondraft will project a light through the image, allowing you to stylize them in many ways.
-Place any light textures in /textures/lights/. No additional editing needed.
+Lights are grayscale PNG textures of square size. Dungeondraft will project a light through the image, allowing you to stylize them in many ways. Place any light textures in /textures/lights/. No additional editing needed.
 
 ## 3. Packaging the pack
+Before you package your pack, you may want to create a preview image of the pack. It will be displayed in the Asset selection window. This is a 256 x 320 pixel PNG file located in base folder. It must be named preview.png.
+
 To bundle your custom assets, go to the dropdown menu inside Dungeondraft and select Package Custom Assets. It will pop open a new window (which may have led you to this guide). Click Browser for the Base Folder path and navigate to your pack folder. You will want to highlight the folder from the outside of the folder rather than inside, then click Select Folder.
 
 Fill in the appropriate fields like the Name, Author, and Version. These fields are displayed to future users. Click Package to create the .dungeondraft_pack file. If you have already set a custom assets directory, it will place the pack there. Otherwise, it will default to the current user's My Documents folder.
