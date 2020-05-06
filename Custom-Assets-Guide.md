@@ -45,7 +45,9 @@ Once you created your pack, you can immediately test it by creating a new map an
 In order to modify a pack, you will need to quit Dungeondraft and delete the .dungeondraft_pack file. Dungeondraft reads any packs into the memory, so you won't be able to modify existing packs without closing it first.
 
 ## 5. Distributing the pack
-Text
+Upload the .dungeondraft_pack to the server of your choice and share the link. That's it. If a user uses the pack to create a map, others who try to open the map will know they have to download this pack in order to open the map safely.
 
 ## Updating the pack
-Text
+When you update your pack, you need to be cognizant of backwards compatibility. If your new pack only adds new assets or change their appearance, you can just delete your own pack and repackage it. Dungeondraft will treat the new version as the same pack as the previous one.
+
+However, if you know that your new pack removes old assets, change their names, or in anyway corrupts maps that were created from the previous version, you need to make sure Dungeondraft treats this a different pack. You do this by going into the pack base folder and deleting the pack.json file before packaging it again.
