@@ -1,5 +1,5 @@
 ## 1. Preparing an asset folder
-Extract the example template zip file to a location of your choice. You can locate the .zip either from the Package Custom Assets window button called 'Example Template' or in the install folder of Dungeondraft. On extracted, you can rename that folder to anything you prefer.
+Extract the example template zip file to a location of your choice. You can locate the .zip either from the Package Custom Assets window button called 'Example Template' or in the install folder of Dungeondraft. Once extracted, you can rename that folder to anything you prefer.
 
 Inside the folder are files and sub-folders that Dungeondraft needs to determine each type of asset. The example tries to provide one example of each type of asset. Use these as references on how to author your own asset. For your own pack, you need an identical structure. You can opt to copy the structure found here or create your own.
 
