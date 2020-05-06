@@ -11,13 +11,28 @@ There are two primary types of files to author. The PNG are your raw art files t
 It is important to keep the PNG files in their respective folders, as Dungeondraft depends on these folders to determine what they will be used for. Subfolders inside these folders are okay, but really only necessary for the /objects folder to help organize a large library of objects.
 
 ### Objects
+Objects are just PNG files. Once placed into /textures/objects or its subfolders, they will start showing up in Dungeondraft's library at the end of the list.
+
+To help organize it, you can add Tags and Tagsets. Open 
+/data/default.dungeondraft_tags in a text editor like Notepad++. You will see a JSON-like format for a section called Tags and a section called Sets. A Tag form a collection of objects, and a Set is a collection of Tags. Imagine Tags as descriptors of objects, and Sets as groups of Tags. These Tags can be same as existing ones in default Dungeondraft tags. These tags and sets will be merged with the default ones. You will need to revert to the Default tags under the Tag Browser if you have overwritten the default tags.
+
+To make, custom colorable objects, draw the colorable area in generally reddish tone. Then inside the tags file, add the reference to the object under "Colorable" tag.
+
 ### Terrain
+Terrain are seamless PNG files. Ideally they are 2048x2048 in size, but the most important feature is that they tile seamlessly. The terrain system has a hidden mechanic that reads the alpha channel of the PNG as a way to blend together different terrain based on depth. If you simply want normal blending, leave the alpha channel alone. Otherwise, read the next section.
+
+Terrain blend with each other based on the depth described in the alpha channel. The brighter the alpha, the taller in elevation that section of the terrain. In real-world analogy, if you draw snow on top of cracked earth, it should fill in the cracks first, because cracks are lower. Likewise, the cracked earth terrain in Dungeondraft has darker alpha for the cracks than the rest of the image. Therefore, when a user draws another terrain over the cracked earth texture, it will fill the cracks before filling the rest of the terrain.
+
 ### Materials
+Materials are seamless PNG files. They require an additional border PNG, which is used to encircle each material. You should name the material and its borders *materialname*_tile.png and *materialname*_border.png respectively.
+
 ### Tilesets
 ### Walls
+/data/walls
 ### Paths
 ### Portals
 ### Lights
+
 
 ## 3. Packaging the pack
 Text
@@ -28,5 +43,5 @@ Text
 ## 5. Distributing the pack
 Text
 
-## Addendum: Updating the pack
+## Updating the pack
 Text
