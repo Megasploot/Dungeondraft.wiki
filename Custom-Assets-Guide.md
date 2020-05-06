@@ -33,6 +33,7 @@ A Tileset is a black-and-white PNG texture that contains square tiles that can b
 * Simple
 * Smart
 * Smart Double
+
 The location of the texture file determines what type of Tileset it is.
 
 #### Simple
