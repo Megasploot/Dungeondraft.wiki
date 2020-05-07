@@ -71,7 +71,7 @@ Paths are long PNGs. Make sure the image loops/tiles left to right. It is ideal 
 Portals are doors, windows, or anything else that can be connect two areas together. They must be exactly 256 pixels wide PNGs. Center the portal image. You do not need additional data for portals to work. Place them in /textures/portals/.
 
 ### Lights
-Lights are grayscale PNG textures of square size. Dungeondraft will project a light through the image, allowing you to stylize them in many ways. Place any light textures in /textures/lights/. No additional editing needed.
+Lights are grayscale PNG textures of square size. Place any light textures in /textures/lights/. No additional editing needed.
 
 ## 3. Packaging the pack
 Before you package your pack, you may want to create a preview image of the pack. It will be displayed in the Asset selection window. This is a 256 x 320 pixel PNG file located in base folder. It must be named preview.png.
