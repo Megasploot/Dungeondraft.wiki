@@ -1,4 +1,4 @@
-## 1. Preparing an asset folder
+## 1. Preparing an asset pack folder
 Extract the example template zip file to a location of your choice. You can locate the .zip either from the Package Custom Assets window button called 'Example Template' or in the install folder of Dungeondraft. Once extracted, you can rename that folder to anything you prefer.
 
 Inside the folder are files and sub-folders that Dungeondraft needs to determine each type of asset. The example tries to provide one example of each type of asset. Use these as references on how to author your own asset. For your own pack, you need an identical structure. You can opt to copy the structure found here or create your own.
@@ -59,6 +59,8 @@ Color is the default color for the tileset.
 
 ### Walls
 Walls are black-and-white long textures that tile seamelessly left-to-right. They can be placed with the Wall tool but also can automatically wrap any Floor Shapes. Line-of-sight blockers will be automatically generated in the middle of your texture when a user creates a wall, so it is important to align where the wall should cut off lighting.
+
+Walls also require an end texture that is placed at the end of a wall. You need to give it the same name as your wall but with '_end.png' in the end. The height of the texture should be the same height you chose for your wall.
 
 Every wall needs an accompanying meta file inside the /data/walls/ folder. Copy the sample_wall.dungeondraft_wall file and change *sample_wall* to the name of your wall. Then edit with a text editor, the path and color to correspond to your texture file and default color respectively.
 
