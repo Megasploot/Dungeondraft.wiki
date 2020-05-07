@@ -76,6 +76,8 @@ Lights are grayscale PNG textures of square size. Dungeondraft will project a li
 ## 3. Packaging the pack
 Before you package your pack, you may want to create a preview image of the pack. It will be displayed in the Asset selection window. This is a 256 x 320 pixel PNG file located in base folder. It must be named preview.png.
 
+You will want to delete any of the sample assets and data if you have not yet done so.
+
 To bundle your custom assets, go to the dropdown menu inside Dungeondraft and select Package Custom Assets. It will pop open a new window (which may have led you to this guide). Click Browser for the Base Folder path and navigate to your pack folder. You will want to highlight the folder from the outside of the folder rather than inside, then click Select Folder.
 
 Fill in the appropriate fields like the Name, Author, and Version. These fields are displayed to future users. Click Package to create the .dungeondraft_pack file. If you have already set a custom assets directory, it will place the pack there. Otherwise, it will default to the current user's My Documents folder.
