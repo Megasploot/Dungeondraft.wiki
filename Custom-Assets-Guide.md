@@ -34,7 +34,7 @@ A Tileset is a black-and-white PNG texture that contains square tiles that can b
 * Smart
 * Smart Double
 
-The location of the texture file determines what type of Tileset it is.
+The location of the texture file determines which type of Tileset it is.
 
 #### Simple
 Simple tilesets randomly picks tiles. These are 1024 x 1024 textures that contain 4 x 4 tiles (16 total). They are randomly placed on the grid.
@@ -42,7 +42,7 @@ Simple tilesets randomly picks tiles. These are 1024 x 1024 textures that contai
 #### Smart
 Smart tilesets pick random tiles unless the user creates a corridor. These are 1024 x 2048 textures that contain 4 x 8 tiles (32 total). The top half functions identically to the simple tileset. The bottom half of the texture are single-wide corridors that are used when a user draws narrow corridors. These must be laid out in the exact same pattern as the example. Dungeondraft will properly place t-junctions, deadends, and corners based on the layout.
 
-### Smart Double
+#### Smart Double
 Smart double tilesets are exactly the same as the Smart tileset except that the texture size is 2048 x 2048 containing 8 x 8 tiles (64 total). It's a smart tile where the author can provide more variety if they desire.
 
 Tilesets can be custom colored. In that case, the artist would create a colored PNG instead of black-and-white. The reddish colors are what Dungeondraft uses as the cue to replace.
