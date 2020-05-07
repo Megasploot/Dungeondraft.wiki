@@ -6,7 +6,7 @@ Inside the folder are files and sub-folders that Dungeondraft need to import eve
 You can skip to [Packaging the pack](#packaging-thepack) to test the example as is. Otherwise, proceed to add a few test assets yourself for the pack.
 
 ## 2. Authoring custom assets
-There are two primary types of files to author. The PNG are your raw art files that will be used to display drawings inside /textures folder. The rest are JSON text files located inside the /data folder. The purpose of each JSON text file is desginated by their file extension (e.g. dungeondraft_wall informs Dungeondraft where the wall file and the default color are).
+There are two primary types of files to author. The PNG are your raw art files that will be used to display drawings inside the /textures folder. The rest are JSON text files located inside the /data folder. The purpose of each JSON text file is desginated by their file extension (e.g. dungeondraft_wall informs Dungeondraft where the wall file and the default color are).
 
 It is important to keep the PNG files in their respective folders, as Dungeondraft depends on these folders to determine what they will be used for. Subfolders inside these folders are okay, but really only necessary for the /objects folder to help organize a large library of objects.
 
