@@ -1,0 +1,1 @@
+[Community Manual](https://www.dropbox.com/sh/z2zonabjv0r7ozi/AADI2vP9TyT5RP1ruTUTBtPFa?dl=0)
