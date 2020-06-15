@@ -57,6 +57,9 @@ Type is either 'normal' or 'custom_color' based on the image type.
 
 Color is the default color for the tileset.
 
+### Patterns
+Patterns use seamlessly tiling textures that usually represent flooring of some kind. There are 2 types of patterns, normal and colorable. Patterns most closely resemble how flooring works in other types of dungeon mapping tools, and can be used when your flooring cannot be cut into square tiles. Place the normal patterns in /textures/patterns/normal/ folder and it is good to go. The colorable patterns need to have fully red areas to recolor and be placed in /textures/patterns/colorable/.
+
 ### Walls
 Walls are black-and-white long textures that tile seamelessly left-to-right. They can be placed with the Wall tool but also can automatically wrap any Floor Shapes. Line-of-sight blockers will be automatically generated in the middle of your texture when a user creates a wall, so it is important to align where the wall should cut off lighting.
 
