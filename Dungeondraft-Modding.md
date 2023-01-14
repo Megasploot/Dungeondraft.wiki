@@ -27,7 +27,9 @@ You can study an update-to-date structure here: https://github.com/Megasploot/Du
 The backbone of a Dungeondraft mod is the scripting. Dungeondraft scripts come in 2 flavors.
 ## Tool Script
 Example tool script: https://github.com/Megasploot/Dungeondraft/blob/master/ddmods/toolmod/scripts/tools/example_tool.gd
+
 A tool script allows you to add a new tool onto the toolbar and extend a current tool featureset or invent completely new ones. You can add UI elements to the tool panel to the left side and also access the object or path library panels on the right.
 ## Export Format Script
 Example export format script: https://github.com/Megasploot/Dungeondraft/blob/master/ddmods/toolmod/scripts/export_formats/example_export_format.gd
+
 Export format script allows you to add a new export format to the Dungeondraft export options. You can embed additional information to a PNG, JPG, or WEBP style export. Or you can extract additional information like LOS data to create your own VTT export format.
