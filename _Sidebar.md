@@ -1,1 +1,1 @@
-[Community Manual](https://www.dropbox.com/sh/z2zonabjv0r7ozi/AADI2vP9TyT5RP1ruTUTBtPFa?dl=0)
+[Community Manual](https://www.dropbox.com/sh/bqygibkze47vi65/AAAnJvMEWaDxPFkxS_H2Mkp7a/v0.9.2.0%20Toxic%20Pangolin/Dungeondraft%20v0.9.2.0%20toxic%20pangolin%20%28The%20Unofficial%20Manual%29.docx?dl=0)
