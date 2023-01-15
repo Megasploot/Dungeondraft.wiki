@@ -36,7 +36,7 @@ Valid tool names are:
 
 ### Functions
 ```gdscript
-ToolPanel Global.Editor.Toolset.CreateModTool(Reference script_instance, string category, string id, string name, string icon)
+ToolPanel Global.Editor.Toolset.CreateModTool(Reference script_instance, String category, String id, String name, String icon)
 ```
 Creates a new tool inside Dungeondraft and automatically generates a Tool Panel as the return.
 
