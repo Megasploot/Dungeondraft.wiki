@@ -24,7 +24,10 @@ You can also include a PNG file named preview.png with 256x320 pixels to give an
 You can study an update-to-date structure here: https://github.com/Megasploot/Dungeondraft/tree/master/ddmods/toolmod
 
 # Scripting
-The backbone of a Dungeondraft mod is the scripting. Dungeondraft scripts come in 2 flavors.
+## Documentation
+### [Scripting Introduction](https://github.com/Megasploot/Dungeondraft/wiki/Scripting-Introduction)
+
+### [Scripting Reference](https://github.com/Megasploot/Dungeondraft/wiki/Scripting-Reference)
 
 ## Development Environment
 The recommended IDE for writing script is Visual Studio Code with the Godot Tools plugin installed. You can find the download for both here:
@@ -37,6 +40,8 @@ By using this setup, you will have access to syntax highlighting and intellisens
 
 
 ## Script Types
+The backbone of a Dungeondraft mod is the scripting. Dungeondraft scripts come in 2 flavors.
+
 ### Tool Script
 Example tool script: https://github.com/Megasploot/Dungeondraft/blob/master/ddmods/toolmod/scripts/tools/example_tool.gd
 
