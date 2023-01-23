@@ -1,3 +1,7 @@
+# Classes
+
+[ToolPanel](https://github.com/Megasploot/Dungeondraft/wiki/ToolPanel)
+
 # Core
 Functions and properties in this section are available to all scripts.
 
