@@ -2,11 +2,19 @@
 
 [ToolPanel](https://github.com/Megasploot/Dungeondraft/wiki/ToolPanel)
 
+[Tool](https://github.com/Megasploot/Dungeondraft/wiki/Tool)
+
+[ObjectTool](https://github.com/Megasploot/Dungeondraft/wiki/ObjectTool)
+
+[SelectTool](https://github.com/Megasploot/Dungeondraft/wiki/SelectTool)
+
 [World](https://github.com/Megasploot/Dungeondraft/wiki/World)
 
 [Asset Instance](https://github.com/Megasploot/Dungeondraft/wiki/Asset-Instance)
 
 [Level](https://github.com/Megasploot/Dungeondraft/wiki/Level)
+
+[Prop](https://github.com/Megasploot/Dungeondraft/wiki/Prop)
 
 # Core
 Functions and properties in this section are available to all scripts.
