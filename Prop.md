@@ -1,6 +1,6 @@
 # Overview
 
-A Prop is a Dungeondraft asset instance of an object. See [Asset Instance](https://github.com/Megasploot/Dungeondraft/wiki/Asset-Instance)
+A Prop is a Dungeondraft asset instance of an object. See [Asset Instance](https://github.com/Megasploot/Dungeondraft/wiki/Asset-Instance).
 
 
 ## Properties
