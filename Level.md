@@ -69,7 +69,7 @@ Node2D Portals
 ```
 Gets the parent class that controls the Portals. This class is not special to Dungeondraft. 
 
-Call get_children() on this class to return Array<Portal> of all objects on this level. See Portal.
+Call get_children() on this class to return Array<Portal> of all portals on this level. See Portal.
 
 &nbsp;
 
@@ -87,7 +87,7 @@ Objects Objects
 ```
 Gets the parent class that controls the Objects.
 
-Call get_children() on this class to return Array<Prop> of all objects on this level. See Prop.
+Call get_children() on this class to return Array<Prop> of all objects on this level. See [Prop](https://github.com/Megasploot/Dungeondraft/wiki/Prop).
 
 &nbsp;
 
