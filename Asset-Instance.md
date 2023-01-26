@@ -4,6 +4,8 @@ An asset instance in Dungeondraft is under-the-hood a Node of various types in G
 
 Best practice is to modify an asset instance through a given function from a Tool rather than accessing its properties directly, with the exception of its transform (ie. position, rotation, and scale).
 
+All asset instances are also Godot Node2Ds and therefore, you will be able to access the functionality here in the Godot docs: [Node2D](https://docs.godotengine.org/en/stable/classes/class_node2d.html)
+
 ## Function
 
 ```gdscript
