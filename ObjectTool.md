@@ -10,6 +10,8 @@ Prop Preview
 
 Gets the preview Prop. This is the object that follows the user's cursor before it is actually placed. Call confirm to force it to place.
 
+See [Prop](https://github.com/Megasploot/Dungeondraft/wiki/Prop).
+
 &nbsp;
 
 ```gdscript
