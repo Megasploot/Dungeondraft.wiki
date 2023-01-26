@@ -60,12 +60,16 @@ Walls Walls
 ```
 Gets the parent class that controls the Walls.
 
+Call get_children() on this class to return Array<Wall> of all walls on this level. See Wall.
+
 &nbsp;
 
 ```gdscript
 Node2D Portals
 ```
-Gets the parent class that controls the Portals. This class is not special to Dungeondraft. You can get an Array<Portal> of all portals by call get_children() on this property.
+Gets the parent class that controls the Portals. This class is not special to Dungeondraft. 
+
+Call get_children() on this class to return Array<Portal> of all objects on this level. See Portal.
 
 &nbsp;
 
@@ -74,12 +78,16 @@ Pathways Pathways
 ```
 Gets the parent class that controls the Pathways.
 
+Call get_children() on this class to return Array<Pathway> of all paths on this level. See Pathway.
+
 &nbsp;
 
 ```gdscript
 Objects Objects
 ```
 Gets the parent class that controls the Objects.
+
+Call get_children() on this class to return Array<Prop> of all objects on this level. See Prop.
 
 &nbsp;
 
@@ -88,12 +96,16 @@ Roofs Roofs
 ```
 Gets the parent class that controls the Roofs.
 
+Call get_children() on this class to return Array<Roof> of all roofs on this level. See Roof.
+
 &nbsp;
 
 ```gdscript
 Lights Lights
 ```
 Gets the parent class that controls the Lights.
+
+Call get_children() on this class to return Array<Light> of all lights on this level. See Light.
 
 &nbsp;
 
