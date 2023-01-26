@@ -90,20 +90,20 @@ Get the current map level number.
 ```gdscript
 Level GetLevelByID(int id)
 ```
-Returns the Level data of Level number id. The starting level is usually 0.
+Returns the [Level](https://github.com/Megasploot/Dungeondraft/wiki/Level) data of Level number id. The starting level is usually 0.
 
 &nbsp;
 
 ```gdscript
 Node GetNodeByID(int id)
 ```
-Returns an asset instance by its id.
+Returns an [Asset Instance](https://github.com/Megasploot/Dungeondraft/wiki/Asset-Instance) by its id.
 
 &nbsp;
 
 ```gdscript
 bool DeleteNodeByID(int id)
 ```
-Tries to delete an asset instance  by its id. Returns true if it succeeds.
+Tries to delete an [Asset Instance](https://github.com/Megasploot/Dungeondraft/wiki/Asset-Instance) by its id. Returns true if it succeeds.
 
 &nbsp;
