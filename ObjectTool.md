@@ -2,6 +2,8 @@
 
 The tool used to edit objects. Inherits from [Tool](https://github.com/Megasploot/Dungeondraft/wiki/Tool).
 
+Accessed by ```Global.Editor.Tools["ObjectTool"]```.
+
 ## Properties
 
 ```gdscript
