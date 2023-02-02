@@ -8,6 +8,8 @@
 
 [ScatterTool](https://github.com/Megasploot/Dungeondraft/wiki/ScatterTool)
 
+[PathTool](https://github.com/Megasploot/Dungeondraft/wiki/PathTool)
+
 [SelectTool](https://github.com/Megasploot/Dungeondraft/wiki/SelectTool)
 
 [World](https://github.com/Megasploot/Dungeondraft/wiki/World)
