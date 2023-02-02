@@ -6,6 +6,8 @@
 
 [ObjectTool](https://github.com/Megasploot/Dungeondraft/wiki/ObjectTool)
 
+[ScatterTool](https://github.com/Megasploot/Dungeondraft/wiki/ScatterTool)
+
 [SelectTool](https://github.com/Megasploot/Dungeondraft/wiki/SelectTool)
 
 [World](https://github.com/Megasploot/Dungeondraft/wiki/World)
