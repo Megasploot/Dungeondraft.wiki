@@ -4,6 +4,27 @@ The tool used to edit objects. Inherits from [Tool](https://github.com/Megasploo
 
 Accessed by ```Global.Editor.Tools["ObjectTool"]```.
 
+## Controls
+
+Controls are UI elements that can be accessed by indexing Controls[id].
+
+
+```gdscript
+HSlider Controls["Rotation"]
+```
+
+Allows the user to adjust the object rotation.
+
+&nbsp;
+
+```gdscript
+HSlider Controls["Scale"]
+```
+
+Allows the user to adjust the object scaling.
+
+&nbsp;
+
 ## Properties
 
 ```gdscript
