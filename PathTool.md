@@ -4,7 +4,7 @@ The tool used to edit paths. Inherits from [Tool](https://github.com/Megasploot/
 
 See [WorldUI](https://github.com/Megasploot/Dungeondraft/wiki/WorldUI).
 
-Note, adding a point directly to the Pathway will not reflect visually the normal behavior to the user. Dungeondraft internall calls Global.World.UI.MarkPolyPoint() which adds a visual point where the mouse cursor is and then informs the Pathway of the changes.
+Note, adding a point directly to the Pathway will not reflect visually the normal behavior to the user. Dungeondraft internally calls Global.World.UI.MarkPolyPoint() which adds a visual point where the mouse cursor is and then informs the Pathway of the changes.
 
 
 Accessed by ```Global.Editor.Tools["PathTool"]```.
@@ -26,7 +26,7 @@ Allows the user to adjust the future path width.
 HSlider Controls["Smoothness"]
 ```
 
-Allows the user o adjust the future path smoothness.
+Allows the user to adjust the future path smoothness.
 
 &nbsp;
 
