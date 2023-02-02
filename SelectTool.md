@@ -91,7 +91,7 @@ Gets a Dictionary of filtered asset layers chosen by the user. Can be modified. 
 ## Functions
 
 ```gdscript
-void Select(Node2D thing, bool value)
+void SelectThing(Node2D thing, bool value)
 ```
 
 External version of Select to allow safe select and deselecting of things. Automatically creates an internal Selectable if it does not exist.
