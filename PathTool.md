@@ -1,6 +1,7 @@
 # Overview
 
 The tool used to edit paths. Inherits from [Tool](https://github.com/Megasploot/Dungeondraft/wiki/Tool).
+
 Note, adding a point directly to the Pathway will not reflect visually the normal behavior to the user. Dungeondraft internall calls Global.World.UI.MarkPolyPoint() which adds a visual point where the mouse cursor is and then informs the Pathway of the changes.
 
 
