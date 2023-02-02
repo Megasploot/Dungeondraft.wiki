@@ -4,6 +4,8 @@
 
 [Tool](https://github.com/Megasploot/Dungeondraft/wiki/Tool)
 
+[WallTool](https://github.com/Megasploot/Dungeondraft/wiki/WallTool)
+
 [ObjectTool](https://github.com/Megasploot/Dungeondraft/wiki/ObjectTool)
 
 [ScatterTool](https://github.com/Megasploot/Dungeondraft/wiki/ScatterTool)
@@ -13,6 +15,8 @@
 [SelectTool](https://github.com/Megasploot/Dungeondraft/wiki/SelectTool)
 
 [World](https://github.com/Megasploot/Dungeondraft/wiki/World)
+
+[WorldUI](https://github.com/Megasploot/Dungeondraft/wiki/WorldUI)
 
 [Asset Instance](https://github.com/Megasploot/Dungeondraft/wiki/Asset-Instance)
 
