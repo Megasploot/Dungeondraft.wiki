@@ -18,6 +18,10 @@
 
 [WorldUI](https://github.com/Megasploot/Dungeondraft/wiki/WorldUI)
 
+[Header](https://github.com/Megasploot/Dungeondraft/wiki/Header)
+
+[AssetPack](https://github.com/Megasploot/Dungeondraft/wiki/AssetPack)
+
 [Asset Instance](https://github.com/Megasploot/Dungeondraft/wiki/Asset-Instance)
 
 [Level](https://github.com/Megasploot/Dungeondraft/wiki/Level)
