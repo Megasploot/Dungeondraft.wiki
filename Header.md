@@ -5,7 +5,7 @@ Header is the class where information about the map meta data and custom assets 
 ## Properties
 
 ```gdscript
-string CreationBuild
+String CreationBuild
 ```
 
 Gets the identifying build version the map was first created in.
