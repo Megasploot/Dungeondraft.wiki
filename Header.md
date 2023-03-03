@@ -1,6 +1,6 @@
 # Overview
 
-Header is the class where information about the map meta data and custom assets is stored. It is safe to read the data within but dangerous to modify anything.
+Header is the class where information about the map meta data and custom assets is stored. It is safe to read the data within but dangerous to modify anything. Can be accessed through Global.Header.
 
 ## Properties
 
