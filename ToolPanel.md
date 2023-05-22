@@ -112,6 +112,13 @@ Creates a note to display on the panel.
 &nbsp;
 
 ```gdscript
+ToolPanel CreateRightsidePanel(String name)
+```
+Creates and returns a Dungeondraft right-side panel that behaves like the left-side tool panel and allows you to add more UI controls for your mod. Must be called from a ToolPanel you created for your mod tool, as it is registered to the tool. It will automatically open and close when your tool is selected. Only one is supported per tool. See https://github.com/Megasploot/Dungeondraft/blob/master/ddmods/toolmod/scripts/tools/example_ui.gd for a usage example.
+
+&nbsp;
+
+```gdscript
 void BeginSection(bool stretch)
 ```
 Encloses all UI controls created afterwards inside a section. Must be closed with EndSection(). The parameter stretch causes the section to extend all the way to the bottom of the panel.
