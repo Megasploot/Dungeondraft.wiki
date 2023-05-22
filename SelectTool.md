@@ -95,6 +95,7 @@ void SelectThing(Node2D thing, bool value)
 ```
 
 External version of Select to allow safe select and deselecting of things. Automatically creates an internal Selectable if it does not exist.
+You will want to call Global.Editor.Toolset.GetToolPanel("SelectTool").OnSelect(type) if you want the Select Tool panel to display the controls that allow the user to edit the selected type.
 
 &nbsp;
 
