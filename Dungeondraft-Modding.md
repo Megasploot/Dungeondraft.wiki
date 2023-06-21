@@ -6,7 +6,7 @@ Dungeondraft mods work by talking to Dungeondraft through a language similar to 
 
 # Structure
 
-Every mod consists of a folder, a .ddmod file inside, and any number of .gd GDSCript files. Dungeondraft will automatically parse every .gd file inside a mod folder and call its start() function. There is no extra step needed to point to their paths. The .ddmod file exists to inform Dungeondraft's filesystem about your mod. It details your mod's name, version, author, unique id, minimum Dungeondraft version, and a description. It is written in the JSON format.
+Every mod consists of a folder, a .ddmod file inside, and any number of .gd GDSCript files. Dungeondraft will automatically parse every .gd file inside a mod folder and call its start() function. There is no extra step needed to point to their paths. The .ddmod file exists to inform Dungeondraft's filesystem about your mod. It details your mod's name, version, author, unique id, minimum Dungeondraft version, and a description. It is written in the JSON format. The dependencies is optional and only necessary if you use scripts from other mods.
 See example:
 
 ```json
@@ -17,6 +17,7 @@ See example:
 	"author": "Megasploot",
 	"description": "Description here",
 	"dd_version": "1.1.0.0",
+	"dependencies": [ "Megasploot.ParentMod" ]
 }
 ```
 
